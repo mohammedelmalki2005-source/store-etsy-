@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-cream: #fdf9f4;
+  --color-surface: #fffdfb;
+  --color-beige: #f5ece2;
+  --color-beige-deep: #eadbcb;
+  --color-border-warm: #e6d6c6;
+  --color-burgundy: #4e161e;
+  --color-burgundy-dark: #360e14;
+  --color-coral: #dc4c5e;
+  --color-coral-dark: #c2394b;
+  --color-blush: #fbe6e8;
+  --color-blush-strong: #f6cfd3;
+  --color-ink: #2b1416;
+  --color-muted: #745b59;
+  --color-gold: #e5a433;
+  --font-serif: var(--font-playfair), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #fdf9f4;
+  color: #2b1416;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Subtle Aida linen dot weave for cozy editorial surfaces */
+.aida-pattern {
+  background-image: radial-gradient(rgba(78, 22, 30, 0.055) 1px, transparent 1px);
+  background-size: 12px 12px;
+}
+
+/* Smooth fade-up micro animation */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.45s ease-out both;
+}
+
+/* Clean custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f5ece2;
+}
+::-webkit-scrollbar-thumb {
+  background: #d6c1b0;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b99982;
+}
